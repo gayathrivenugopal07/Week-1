@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "category": "HTML",
+    "title": "A little structure goes a long way",
+    "excerpt": "Semantic HTML makes a page easier to navigate, understand, and maintain.",
+    "content": "Start with a meaningful document outline. Use header, nav, main, section and footer to describe the purpose of content. Give every input a visible label and keep headings in a logical order. These small choices help people and assistive technologies navigate a page.",
+    "symbol": "01",
+    "tone": "mint",
+    "date": "Week 1 \u00b7 Note 01",
+    "readTime": 2
+  },
+  {
+    "id": 2,
+    "category": "CSS",
+    "title": "Layouts that make room for everyone",
+    "excerpt": "A practical look at flexible grids and responsive design.",
+    "content": "CSS Grid handles two-dimensional layouts while Flexbox is useful for rows and alignment. Use repeat(auto-fit, minmax(...)) for adaptable cards, relative units for spacing, and media queries when the content needs a different arrangement. Test narrow screens and keyboard navigation.",
+    "symbol": "\u229e",
+    "tone": "peach",
+    "date": "Week 1 \u00b7 Note 02",
+    "readTime": 3
+  },
+  {
+    "id": 3,
+    "category": "React",
+    "title": "Think in small components",
+    "excerpt": "Turn a large interface into clear, reusable building blocks.",
+    "content": "A component is a reusable function that returns interface elements. Props pass information from a parent to a child. Keep components focused: a Card displays a post, while a Button encapsulates shared button styling. Reuse them by supplying different props.",
+    "symbol": "\u2318",
+    "tone": "lavender",
+    "date": "Week 1 \u00b7 Note 03",
+    "readTime": 4
+  },
+  {
+    "id": 4,
+    "category": "JavaScript",
+    "title": "Small functions, clearer ideas",
+    "excerpt": "Array methods make everyday interface logic easier to follow.",
+    "content": "Use map to transform arrays into elements and filter to select matching records. Normalize search text with trim and toLowerCase. Combine category and search conditions so the visible list always reflects both controls. Keep source data unchanged.",
+    "symbol": "{ }",
+    "tone": "yellow",
+    "date": "Week 1 \u00b7 Note 04",
+    "readTime": 2
+  },
+  {
+    "id": 5,
+    "category": "React",
+    "title": "State is a conversation",
+    "excerpt": "Understand how an interface responds to user events.",
+    "content": "useState stores information that can change over time. A controlled input reads its value from state and updates it in an onChange handler. Derive filtered posts from the current query and category instead of storing another copy of the same list.",
+    "symbol": "\u2192",
+    "tone": "mint",
+    "date": "Week 1 \u00b7 Note 05",
+    "readTime": 3
+  },
+  {
+    "id": 6,
+    "category": "CSS",
+    "title": "The details that make a page feel good",
+    "excerpt": "Readable type, visible focus, and a little breathing room.",
+    "content": "Use sufficient contrast, comfortable line heights, and consistent spacing. A visible focus outline helps keyboard users. Prefer native buttons for actions and links for navigation. Add reduced-motion support if your design includes animations.",
+    "symbol": "Aa",
+    "tone": "peach",
+    "date": "Week 1 \u00b7 Note 06",
+    "readTime": 4
+  }
+]

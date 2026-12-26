@@ -1,0 +1,4 @@
+import React from 'react';
+import {useState} from 'react';
+import Button from './Button.jsx';
+export default function Form({title='Leave a note',onSubmit}) {const [sent,setSent]=useState(false);return <form className="note-form" onSubmit={e=>{e.preventDefault();onSubmit?.(Object.fromEntries(new FormData(e.currentTarget)));setSent(true);e.currentTarget.reset();}}><h3>{title}</h3><p>A local form demo. Your message stays in this browser session.</p><label>Name<input name="name" required maxLength="80" autoComplete="name" /></label><label>Email<input name="email" type="email" required autoComplete="email" /></label><label>Message<textarea name="message" required maxLength="1000" rows="3" /></label><Button type="submit">Save demo message →</Button><p role="status">{sent?'Message saved for this session. Nothing was sent to a server.':''}</p></form>;}
